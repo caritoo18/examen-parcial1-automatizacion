@@ -1,5 +1,5 @@
-git init
-git push origin master
-git checkout 
-git commit 
-git status
+git init    inicializa git 
+git push origin master  sube desde la rama
+git checkout cambia de rama
+git commit  sube local 
+git status checa los documentos o archivos por subir 
